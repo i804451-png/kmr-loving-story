@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>내 첫 웹사이트</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h1>안녕 규리야!</h1>
+    <p>내가 웹사이트를 만들어봣어 😊</p>
+
+    <!-- 버튼 클릭 시 이미지 표시/숨기기 -->
+    <button onclick="showImage()">너만 봐</button>
+
+    <div id="imageContainer" style="display:none; margin-top:20px;">
+        <img src="gyuri.jpg" alt="예시 이미지" width="300">
+    </div>
+</div>
+
+<!-- 자바스크립트: 버튼 클릭 시 이미지 표시/숨기기 -->
+<script>
+function showImage() {
+    var img = document.getElementById("imageContainer");
+    if (img.style.display === "none") {
+        img.style.display = "block";  // 안 보이면 나타나게
+    } else {
+        img.style.display = "none";   // 보이면 사라지게
+    }
+}
+</script>
+
+</body>
+</html>
+
